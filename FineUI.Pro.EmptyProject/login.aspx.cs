@@ -89,7 +89,7 @@ namespace FineUI.Pro.EmptyProject
             }
             else
             {
-                Alert.ShowInTop("用户名或密码错误！", MessageBoxIcon.Error);
+                Alert.ShowInTop("用户名或密码错误！", MessageBoxKind.Error);
             }
         }
 

@@ -16,7 +16,7 @@ namespace FineUI.Pro.EmptyProject
 
         protected void btnHello_Click(object sender, EventArgs e)
         {
-            Alert.Show("你好 FineUI！", MessageBoxIcon.Warning);
+            Alert.Show("你好 FineUI！", MessageBoxKind.Warning);
         }
 
     }
